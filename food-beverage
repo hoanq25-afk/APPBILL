@@ -1,0 +1,6 @@
+food-beverage/
+├── package.json
+├── .env
+├── server.js
+└── public/
+    └── index.html
